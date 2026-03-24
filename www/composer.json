@@ -1,0 +1,6 @@
+{
+    "name": "tema/www",
+    "require": {
+        "guzzlehttp/guzzle": "^7.10"
+    }
+}
