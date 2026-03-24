@@ -5,7 +5,6 @@ require 'vendor/autoload.php';
 use App\ClickhouseExample;
 
 
-
 // ClickHouse
 $click = new ClickhouseExample();
 echo $click->query('SELECT count() FROM system.tables');
